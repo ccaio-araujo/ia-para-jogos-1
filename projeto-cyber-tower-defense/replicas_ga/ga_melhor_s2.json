@@ -1,0 +1,16 @@
+{
+  "pesos": {
+    "w_risco": 374.27,
+    "w_info": 6.678,
+    "d_iso": 8.54,
+    "escassez": 1.696,
+    "pprop": 0.249,
+    "lr_alerta": 3.348,
+    "horizonte": 5.642,
+    "kappa": 2.456
+  },
+  "validacao": {
+    "score": -68.76833333333333,
+    "defesa": 84.0
+  }
+}

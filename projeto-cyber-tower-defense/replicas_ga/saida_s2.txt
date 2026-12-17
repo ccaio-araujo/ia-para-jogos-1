@@ -1,0 +1,26 @@
+GA (so aleatorios): populacao=20  geracoes=10  sementes de treino=100  processos=6
+  geracao  0: melhor  -68.05 (defesa  84.0%)  media  -96.48  pior -143.46   [    4s]
+  geracao  1: melhor  -68.05 (defesa  84.0%)  media  -87.23  pior -120.17   [    6s]
+  geracao  2: melhor  -65.41 (defesa  87.0%)  media  -83.30  pior -115.60   [    9s]
+  geracao  3: melhor  -65.41 (defesa  87.0%)  media  -75.61  pior -107.43   [   12s]
+  geracao  4: melhor  -63.85 (defesa  89.0%)  media  -74.67  pior -108.12   [   15s]
+  geracao  5: melhor  -63.69 (defesa  89.0%)  media  -73.24  pior -104.84   [   17s]
+  geracao  6: melhor  -62.76 (defesa  90.0%)  media  -73.38  pior -108.33   [   20s]
+  geracao  7: melhor  -62.76 (defesa  90.0%)  media  -74.00  pior -105.41   [   23s]
+  geracao  8: melhor  -61.90 (defesa  91.0%)  media  -66.02  pior  -84.98   [   25s]
+  geracao  9: melhor  -61.80 (defesa  92.0%)  media  -65.65  pior  -79.83   [   27s]
+  geracao 10: melhor  -61.80 (defesa  92.0%)  media  -71.09  pior -111.41   [   29s]
+
+Campeao escolhido na VALIDACAO (sementes 3000-3299): score -68.8, defesa 84.0%
+
+== TESTE FINAL (800 sementes novas, comparacao PAREADA) ==
+  Util(GA) - Util(busca aleatoria)  defesa   +2.4 pp [  +0.0,   +4.7]   score   +0.7 [  -1.5,   +2.9]
+  Util(GA) - Util(manual)           defesa  +18.2 pp [ +15.0,  +21.5]   score  +12.5 [  +9.7,  +15.4]
+  Util(GA) - Estatico forte         defesa   +2.2 pp [  -0.0,   +4.5]   score   -1.2 [  -3.4,   +0.9]
+
+Util(GA) no teste: defesa 87.8% [85.3, 89.8]   score -65.8 +- 31.2
+
+Melhores pesos (cole em PESOS_GA no defensor_utilidade.py):
+PESOS_GA = dict(w_risco=374.27, w_info=6.68, d_iso=8.54, escassez=1.70, pprop=0.25, lr_alerta=3.35, horizonte=5.64, kappa=2.46)
+
+Arquivos gerados: ga_historico.csv, ga_melhor.json
