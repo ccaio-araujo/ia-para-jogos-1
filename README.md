@@ -11,6 +11,7 @@ Atividades da disciplina, turma T01, professor Charles Andrye Galvão Madeira.
 | [`q-learning-toy-text`](q-learning-toy-text) | 3.5 Aprendizado | Q-learning e SARSA em ambientes Toy Text |
 | [`astar-arad-bucharest`](astar-arad-bucharest) | 4.1 Pathfinding | Execução manual do A* no grafo da Romênia |
 | [`astar-lago-congelado`](astar-lago-congelado) | 4.2 Pathfinding | Experimentos com A* no FrozenLake |
+| [`projeto-cyber-tower-defense`](projeto-cyber-tower-defense) | Projeto da 3ª unidade | Defesa de rede em um tower defense de cibersegurança: FSM, utilidade com crença, algoritmo genético e Q-learning |
 
 ## Conteúdo da disciplina
 Histórico da IA e jogos · Jogos para IA vs IA para jogos · Conceitos e paradigmas de IA para jogos · Panorama da IA para jogos ·
